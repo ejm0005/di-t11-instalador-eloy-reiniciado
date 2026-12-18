@@ -1,0 +1,37 @@
+LICENCIA DE USO DE SOFTWARE — GYMFIT MANAGER
+
+Copyright (c) 2026 Eloy Jiménez Medina, Davante MEDAC Sevilla Este
+Propietario / Solicitante de distribución: Cadena GymFit
+
+1. CONCESIÓN DE LICENCIA
+Se concede al usuario (incluidos los puestos y equipos de recepción de la cadena
+GymFit) una licencia limitada, no exclusiva e intransferible para instalar,
+ejecutar y desinstalar la aplicación GymFit Manager conforme a las condiciones
+establecidas en este documento.
+
+2. USO PERMITIDO
+La aplicación se distribuye para su uso operativo en la gestión de recepción y
+actividades de GymFit. Queda prohibido utilizar el software con fines ilícitos
+o contrarios a la normativa vigente.
+
+3. PROPIEDAD INTELECTUAL Y RESTRICCIONES
+- El código, el diseño de interfaz, el empaquetado y la documentación asociada
+  pertenecen a su autor/a o a los titulares de los respectivos componentes
+  utilizados (incluido el entorno Java / JavaFX y herramientas de empaquetado
+  y distribución).
+- No se permite descompilar, realizar ingeniería inversa, modificar ni
+  redistribuir la aplicación o su instalador sin autorización previa, salvo en
+  los casos expresamente permitidos por la legislación aplicable.
+
+4. EXCLUSIÓN DE GARANTÍAS Y RESPONSABILIDAD
+El software se suministra "TAL CUAL" ("AS IS"), sin garantías expresas ni
+implícitas de ningún tipo, incluidas las garantías de comerciabilidad,
+adecuación a un fin particular o ausencia de errores. En ningún caso el autor
+será responsable de daños directos, indirectos, pérdida de datos o interrupción
+del servicio derivados del uso o imposibilidad de uso de la aplicación.
+
+5. DESINSTALACIÓN Y VIGENCIA
+Esta licencia es válida mientras el software permanezca instalado o en uso de
+acuerdo con estas cláusulas. El usuario puede desinstalar la aplicación en
+cualquier momento mediante el desinstalador del sistema o el asistente
+correspondiente.
