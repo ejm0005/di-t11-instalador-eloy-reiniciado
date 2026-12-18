@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\elost\IdeaProjects\di-helpndoc-ejm0005\distribution\gymfit_eloy_firmada.jar</jar>
+  <outfile>C:\Users\elost\IdeaProjects\di-helpndoc-ejm0005\distribution\gymfit_eloy.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\elost\IdeaProjects\di-helpndoc-ejm0005\distribution\icon\gymfit.ico</icon>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>true</requires64Bit>
+    <minVersion>25</minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+</launch4jConfig>
